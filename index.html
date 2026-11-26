@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ceia de Natal Gastando Pouco: cardápios, lista de compras e receitas</title>
+<meta name="description" content="Sua ceia de Natal organizada, sem gastar demais: 3 cardápios, lista de compras, cronograma, 5 receitas salgadas e 23 sobremesas de travessa.">
+<meta property="og:title" content="Sua ceia de Natal organizada, sem gastar demais">
+<meta property="og:description" content="Cardápios, lista de compras, cronograma e receitas em um só material.">
+<link rel="preload" as="image" href="img/kit.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff8ec;color:#2b1c14;font:500 16px/1.55 Montserrat,system-ui,"Segoe UI",Roboto,sans-serif;padding-bottom:92px}
+img{max-width:100%;height:auto;display:block}
+h1,h2{font-family:Montserrat,system-ui,sans-serif;font-weight:900;line-height:1.15;text-wrap:balance}
+h1{font-size:31px;color:#fff}
+h2{font-size:27px;color:#0f5e32;text-align:center;margin-bottom:10px}
+.wrap{max-width:620px;margin:0 auto;padding:0 18px}
+section{padding:40px 0}
+.verde.vermelho{background:linear-gradient(#b30d27,#870719)}
+.sub{text-align:center;color:#5d5142;margin-bottom:22px}
+.contador{background:#c8102e;color:#fff;text-align:center;padding:10px 0 11px;font-weight:800;font-size:15px}
+.relogio{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0}
+.relogio div{background:#97081f;border-radius:10px;padding:6px 0 5px}
+.relogio b{display:block;color:#ffc21a;font-size:23px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}
+.relogio span{font-size:11px;font-weight:700}
+.chamada{font-size:13px}
+.tag{display:inline-block;background:#ffc21a;color:#3a1005;border-radius:30px;padding:6px 16px;font-size:12px;font-weight:900;letter-spacing:.06em}
+.hero{text-align:center;padding:16px 0 32px;color:#fff;background:#106235}
+.hero h1{margin:11px 0 9px}
+.hero h1 em{font-style:normal;color:#ffc21a;display:block}
+.hero p{font-size:15px}
+.hero .kit{display:block;width:calc(100% + 36px);max-width:none;margin:6px -18px 12px}
+.hero .selos,.hero .leg{color:#d9efdf}
+.hero .leg{margin-top:4px;font-size:11px}
+.hero .preco b{color:#ffc21a}
+.leg{font-size:12px;color:#7a6d5a;text-align:center;margin-top:8px}
+.preco{font-size:17px;margin-bottom:12px}
+.preco b{font-size:28px;color:#c8102e}
+.btn{display:block;width:100%;background:#d2102f;color:#fff;text-align:center;text-decoration:none;font-weight:900;font-size:17px;padding:17px 12px;border-radius:14px;box-shadow:0 5px 0 #7c0418}
+.hero .btn{background:linear-gradient(#ffd04a,#f5ac00);color:#3a1005;box-shadow:0 5px 0 #8a5c00}
+.btn:hover{filter:brightness(1.07)}
+.btn:focus-visible,summary:focus-visible{outline:3px solid #ffc21a;outline-offset:3px}
+.selos{font-size:13px;color:#6b5f4d;margin-top:14px}
+.verde{background:#0f5e32;color:#fff}
+.verde h2{color:#fff}
+.verde .sub{color:#e8d9b4}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nums div{background:rgba(255,255,255,.08);border:1px solid rgba(222,186,112,.45);border-radius:14px;padding:16px 10px;text-align:center;font-size:15px;line-height:1.35}
+.nums b{display:block;font:700 34px Montserrat,sans-serif;color:#ffc21a}
+.cards{display:grid;gap:12px}
+.card{background:#fff;border:1px solid #eadfc6;border-left:5px solid #c8102e;border-radius:12px;padding:14px 16px}
+.card b{display:block;color:#0f5e32}
+.vitrine{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #eadfc6}
+figure img{width:100%}
+figcaption{padding:9px 10px 11px;line-height:1.3}
+figcaption b{display:block;font-size:15px;color:#0f5e32}
+figcaption span{font-size:13px;color:#7a6d5a}
+.mais{background:#ffc21a;color:#2b2218;border-radius:12px;text-align:center;font-weight:700;padding:13px;margin-top:14px}
+.paginas{position:relative;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;scrollbar-width:none}
+.paginas::-webkit-scrollbar{display:none}
+.paginas div{flex:0 0 78%;scroll-snap-align:center;border-radius:12px;overflow:hidden;box-shadow:0 6px 16px rgba(60,40,10,.18);background:#fbf6ea}
+.paginas img{width:100%}
+.pontos{display:flex;justify-content:center;gap:4px}
+.pontos button{width:28px;height:28px;border:0;background:radial-gradient(circle,#cbb98f 0 5px,transparent 6px);cursor:pointer}
+.pontos button.on{background:radial-gradient(circle,#c8102e 0 6px,transparent 7px)}
+ol{list-style:none;counter-reset:p;display:grid;gap:14px}
+ol li{counter-increment:p;position:relative;padding-left:54px;min-height:40px}
+ol li:before{content:counter(p);position:absolute;left:0;top:2px;width:40px;height:40px;border-radius:50%;background:#c8102e;color:#fff;font:700 19px/40px Montserrat,sans-serif;text-align:center}
+ol li b{display:block;color:#0f5e32}
+ol li span{font-size:16px;color:#4d4234}
+ul.check{list-style:none;display:grid;gap:2px}
+ul.check li{position:relative;padding:9px 0 9px 32px;border-bottom:1px solid #eadfc6}
+ul.check li:before{content:"\2713";position:absolute;left:4px;color:#0f5e32;font-weight:800}
+.naoe{margin-top:18px;font-size:15px;color:#6b5f4d;text-align:center}
+.bonus{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:12px;border:1px solid #eadfc6;margin-bottom:12px}
+.bonus img{border-radius:10px}
+.bonus b{color:#0f5e32;display:block;line-height:1.3}
+.bonus span{font-size:15px;color:#5d5142;display:block;line-height:1.4;margin-top:3px}
+.oferta{background:#fff;border:3px solid #ffc21a;border-radius:20px;padding:24px 18px;text-align:center}
+.oferta ul{text-align:left;margin:8px 0 20px}
+.oferta .valor{font:700 54px/1 Montserrat,sans-serif;color:#c8102e;margin-bottom:4px}
+.oferta small{display:block;color:#6b5f4d;margin-bottom:18px}
+.garantia{background:#f1e8d1;border-radius:18px;padding:26px 20px;text-align:center}
+details{background:#fff;border:1px solid #eadfc6;border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:15px 40px 15px 16px;list-style:none;position:relative;color:#0f5e32}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:16px;top:12px;font-size:22px}
+details[open] summary:after{content:"\2212"}
+details p{padding:0 16px 16px;color:#4d4234;font-size:16px}
+.final{text-align:center}
+.final .btn{background:#ffc21a;color:#2b2218;box-shadow:0 5px 0 #8d7138;margin-top:20px}
+footer{font-size:13px;color:#7a6d5a;text-align:center;padding:28px 0}
+footer p{margin-bottom:8px}
+.fixo{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.97);border-top:1px solid #e0d2b0;padding:10px 14px calc(12px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:.25s;z-index:9}
+.fixo.on{transform:none;visibility:visible}
+.fixo div{max-width:584px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.fixo strong{font:700 24px Montserrat,sans-serif;color:#c8102e;white-space:nowrap}
+.fixo .btn{padding:13px 10px;font-size:17px}
+@media(min-width:700px){h1{font-size:42px}.nums{grid-template-columns:repeat(4,1fr)}.vitrine{grid-template-columns:repeat(2,1fr)}.paginas div{flex-basis:calc((100% - 24px)/3);scroll-snap-align:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fixo{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="contador" id="contador" hidden><div class="wrap">
+<p>🎄 O Natal chega em:</p>
+<div class="relogio"><div><b id="cd">0</b><span>Dias</span></div><div><b id="ch">0</b><span>Horas</span></div><div><b id="cm">0</b><span>Min</span></div><div><b id="cs">0</b><span>Seg</span></div></div>
+<p class="chamada">Ainda dá tempo de organizar a sua ceia.</p>
+</div></div>
+
+<header class="hero"><div class="wrap">
+<span class="tag">CEIA DE NATAL 2026</span>
+<h1>Sua ceia de Natal organizada, <em>sem gastar demais</em></h1>
+<p>3 cardápios, lista de compras, cronograma e 28 receitas com passo a passo.</p>
+<img class="kit" src="img/kit.webp" alt="Kit digital Ceia de Natal Gastando Pouco: guia da ceia, receitas, sobremesas de travessa e bônus" width="1200" height="743" fetchpriority="high">
+<p class="preco">Pagamento único de <b>R$ 35</b></p>
+<a class="btn comprar" href="https://pay.kiwify.com.br/4tjul66">Quero minha ceia organizada</a>
+<p class="selos">Acesso digital por e-mail · Garantia de 7 dias</p>
+<p class="leg">Material digital em PDF. Imagens ilustrativas.</p>
+</div></header>
+
+<section class="verde vermelho"><div class="wrap">
+<h2>Pouco tempo? O planejamento já está feito</h2>
+<p class="sub">Você escolhe e segue o passo a passo.</p>
+<div class="nums">
+<div><b>3</b>cardápios prontos para 10 pessoas</div>
+<div><b>5</b>receitas salgadas passo a passo</div>
+<div><b>13</b>sobremesas com até 45 min de preparo, mais geladeira</div>
+<div><b>16</b>sobremesas sem forno</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Onde a ceia costuma ficar cara</h2>
+<p class="sub">E o que o material faz para você não cair nisso.</p>
+<div class="cards">
+<div class="card"><b>Prato demais na mesa</b>Os cardápios já vêm montados, sem exagero. Mais pratos não deixam a ceia melhor, só mais cara.</div>
+<div class="card"><b>Comprar o que já tem em casa</b>A lista é para marcar: você confere a despensa e compra só o que falta.</div>
+<div class="card"><b>Comprar quantidade no chute</b>As quantidades já estão calculadas para 10 pessoas, com ajuste dos principais itens para 6 ou 15.</div>
+<div class="card"><b>Compra feita na correria</b>O cronograma separa o que comprar antes e o que deixar para perto do dia.</div>
+</div>
+</div></section>
+
+<section style="padding-top:4px"><div class="wrap">
+<h2>O que vai para a sua mesa</h2>
+<p class="sub">Algumas das receitas do material.</p>
+<div class="vitrine"><figure><img src="img/pernil-assado.jpg" alt="Pernil assado" loading="lazy" width="480" height="480"><figcaption><b>Pernil assado</b><span>com ervas e laranja</span></figcaption></figure><figure><img src="img/frango-assado.jpg" alt="Frango assado" loading="lazy" width="480" height="480"><figcaption><b>Frango assado</b><span>com ervas e limão</span></figcaption></figure><figure><img src="img/salpicao-frango.jpg" alt="Salpicão de frango" loading="lazy" width="480" height="480"><figcaption><b>Salpicão de frango</b><span>faça na véspera</span></figcaption></figure><figure><img src="img/farofa-natalina.jpg" alt="Farofa natalina" loading="lazy" width="480" height="480"><figcaption><b>Farofa natalina</b><span>pronta em 20 min</span></figcaption></figure><figure><img src="img/pave-panetone.jpg" alt="Pavê de panetone" loading="lazy" width="480" height="480"><figcaption><b>Pavê de panetone</b><span>sem forno</span></figcaption></figure><figure><img src="img/charlotte-baunilha-morangos.jpg" alt="Charlotte de morango" loading="lazy" width="480" height="480"><figcaption><b>Charlotte de morango</b><span>sem forno</span></figcaption></figure><figure><img src="img/mousse-maracuja-calda.jpg" alt="Mousse de maracujá" loading="lazy" width="480" height="480"><figcaption><b>Mousse de maracujá</b><span>30 min + geladeira</span></figcaption></figure><figure><img src="img/torta-limao-colher.jpg" alt="Torta de limão" loading="lazy" width="480" height="480"><figcaption><b>Torta de limão</b><span>30 min + geladeira</span></figcaption></figure><figure><img src="img/bombom-uva.jpg" alt="Bombom de uva" loading="lazy" width="480" height="480"><figcaption><b>Bombom de uva</b><span>sem forno</span></figcaption></figure><figure><img src="img/cheesecake-colher-frutas.jpg" alt="Cheesecake de colher" loading="lazy" width="480" height="480"><figcaption><b>Cheesecake de colher</b><span>sem forno</span></figcaption></figure></div>
+<p class="mais">São 5 receitas salgadas e 23 sobremesas de travessa</p>
+<p class="leg">Imagens ilustrativas. O resultado varia com ingredientes, forno e prática.</p>
+</div></section>
+
+<section style="background:#f1e8d1"><div class="wrap">
+<h2>Veja por dentro</h2>
+<p class="sub">Receitas com foto, ingredientes e passo a passo. Arraste para o lado.</p>
+<div class="paginas" id="paginas" tabindex="0" aria-label="Amostra de páginas do material"><div><img src="img/am-charlotte.jpg" alt="Receita da charlotte de baunilha com foto e ingredientes" loading="lazy" width="758" height="1076"></div><div><img src="img/am-preparo.jpg" alt="Modo de preparo com montagem das camadas" loading="lazy" width="758" height="1076"></div><div><img src="img/am-pernil.jpg" alt="Receita do pernil assado com foto e ingredientes" loading="lazy" width="758" height="1076"></div><div><img src="img/am-bombom.jpg" alt="Receita do bombom de uva com foto e ingredientes" loading="lazy" width="758" height="1076"></div><div><img src="img/am-panetone.jpg" alt="Receita do pavê de panetone com foto e ingredientes" loading="lazy" width="758" height="1076"></div></div>
+<div class="pontos" id="pontos"><button type="button" aria-label="Ver página 1"></button><button type="button" aria-label="Ver página 2"></button><button type="button" aria-label="Ver página 3"></button><button type="button" aria-label="Ver página 4"></button><button type="button" aria-label="Ver página 5"></button></div>
+<div style="margin-top:20px"><a class="btn comprar" href="https://pay.kiwify.com.br/4tjul66">Quero minha ceia organizada</a></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Sua ceia em 5 passos</h2>
+<p class="sub">Do convite à mesa pronta.</p>
+<ol><li><b>Conte os convidados</b><span>Adulto vale 1 porção e criança até 10 anos vale meia.</span></li><li><b>Escolha o cardápio</b><span>São 3 combinações prontas: tradicional, sem porco e enxuta.</span></li><li><b>Olhe a despensa</b><span>Risque da lista de compras o que você já tem em casa.</span></li><li><b>Compre em duas etapas</b><span>Primeiro o que não estraga. Carnes e frescos mais perto do dia.</span></li><li><b>Adiante na véspera</b><span>Sobremesas, salpicão e tempero da carne ficam prontos antes.</span></li></ol>
+</div></section>
+
+<section style="padding-top:4px"><div class="wrap">
+<h2>É para você que...</h2>
+<ul class="check">
+<li>vai receber a família no Natal e não sabe por onde começar</li>
+<li>quer uma mesa bonita sem comprar além do necessário</li>
+<li>quer deixar boa parte pronta na véspera</li>
+<li>quer ideias de sobremesa para o Natal e o Réveillon</li>
+</ul>
+<p class="naoe">Não é para quem procura comida pronta ou entrega: é um material digital para fazer a ceia em casa.</p>
+</div></section>
+
+<section style="background:#f1e8d1"><div class="wrap">
+<h2>E você ainda leva 2 bônus</h2>
+<p class="sub">Incluídos no mesmo pagamento.</p>
+<div class="bonus"><img src="img/bonus-oracao.jpg" alt="" loading="lazy" width="96" height="96"><div><b>Oração e Reflexão de Natal</b><span>7 dias de reflexão, orações para a ceia e perguntas para conversar à mesa.</span></div></div>
+<div class="bonus"><img src="img/bonus-planner.jpg" alt="" loading="lazy" width="96" height="96"><div><b>Planner de Ano Novo 2027</b><span>Metas, hábitos, finanças, calendário e uma página para cada mês.</span></div></div>
+</div></section>
+
+<section id="oferta"><div class="wrap">
+<div class="oferta">
+<h2>Ceia de Natal Gastando Pouco</h2>
+<ul class="check">
+<li>Guia Comece Aqui</li>
+<li>3 cardápios para 10 pessoas</li>
+<li>Lista de compras com ajuste de quantidades</li>
+<li>Cronograma da ceia, de 17 a 24/12</li>
+<li>5 receitas salgadas: pernil, frango, arroz, farofa e salpicão</li>
+<li>23 sobremesas de travessa com foto</li>
+<li>Bônus: Oração e Reflexão de Natal</li>
+<li>Bônus: Planner de Ano Novo 2027</li>
+</ul>
+<p class="valor">R$ 35</p>
+<small>pagamento único, não é assinatura</small>
+<a class="btn comprar" href="https://pay.kiwify.com.br/4tjul66">Quero minha ceia organizada</a>
+<p class="selos">Você finaliza a compra na página segura da Kiwify</p>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="garantia">
+<h2>Garantia de 7 dias</h2>
+<p>Abra o material com calma. Se não for o que você esperava, peça o reembolso em até 7 dias após a compra, pela própria plataforma de pagamento.</p>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2 style="margin-bottom:20px">Perguntas frequentes</h2>
+<details><summary>Como eu recebo o material?</summary><p>Depois que o pagamento é confirmado, o acesso chega no e-mail informado na compra. São arquivos digitais em PDF. Nada é enviado pelos Correios.</p></details><details><summary>Dá para usar no celular?</summary><p>Sim. Os arquivos têm índice clicável. Se preferir, imprima só a lista de compras e o cronograma.</p></details><details><summary>Preciso saber cozinhar muito bem?</summary><p>Não precisa ser profissional. Cada receita tem ingredientes, passo a passo e dicas, e indica o nível: as 5 salgadas são fáceis, e as sobremesas vão de fáceis a médias.</p></details><details><summary>E se eu receber mais ou menos de 10 pessoas?</summary><p>As quantidades da ceia são para 10 pessoas, e há uma tabela para ajustar os principais itens para 6 ou 15.</p></details><details><summary>Minha família não come carne de porco. Serve?</summary><p>Serve. Há um cardápio sem porco, com frango, e a lista de compras mostra as trocas.</p></details><details><summary>E se eu estiver com pouco tempo?</summary><p>Escolha o cardápio enxuto, que pede menos compras e deixa menos louça. O cronograma vai de 17 a 24/12 e, se a sua ceia for no dia 25, é só somar um dia.</p></details><details><summary>É assinatura?</summary><p>Não. É um pagamento único de R$ 35.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias após a compra para pedir o reembolso pela própria plataforma de pagamento.</p></details>
+</div></section>
+
+<section class="verde final"><div class="wrap">
+<h2>Chegue ao dia 24 sabendo o que fazer</h2>
+<p class="sub" style="margin-bottom:0">Comece agora pelo cardápio e pela lista de compras.</p>
+<a class="btn comprar" href="https://pay.kiwify.com.br/4tjul66">Quero minha ceia organizada</a>
+<p class="selos" style="color:#e8d9b4">R$ 35 · Garantia de 7 dias</p>
+</div></section>
+
+<footer><div class="wrap">
+<p>Ceia de Natal Gastando Pouco · Produto digital</p>
+<p>Imagens ilustrativas. Teste as receitas antes de um grande evento. Confira os ingredientes em caso de alergia.</p>
+<p>Esta página usa o pixel da Meta (cookies) para medir visitas e anúncios.</p>
+<p>Este site não é afiliado ao Facebook ou à Meta.</p>
+</div></footer>
+
+<div class="fixo" id="fixo"><div><strong>R$ 35</strong><a class="btn comprar" href="https://pay.kiwify.com.br/4tjul66">Quero minha ceia</a></div></div>
+
+<script>
+(function(){
+  // contagem real ate o Natal (25/12/2026); some quando chega
+  var alvo=new Date(2026,11,25).getTime(), c=document.getElementById('contador');
+  function dois(n){return (n<10?'0':'')+n}
+  function relogio(){
+    var t=Math.floor((alvo-Date.now())/1000); if(t<=0){c.hidden=true;return}
+    document.getElementById('cd').textContent=Math.floor(t/86400);
+    document.getElementById('ch').textContent=dois(Math.floor(t%86400/3600));
+    document.getElementById('cm').textContent=dois(Math.floor(t%3600/60));
+    document.getElementById('cs').textContent=dois(t%60);
+    c.hidden=false;
+  }
+  relogio(); setInterval(relogio,1000);
+
+  // o pixel so liga no site publicado, para a pre-visualizacao nao sujar os dados
+  var publicado=location.protocol.indexOf('http')===0&&!/^(localhost|127\.)/.test(location.hostname);
+  if(publicado){
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','1842265020350535'); fbq('track','PageView');
+  }
+
+  // leva as UTMs do anuncio ate o checkout e registra o clique no botao
+  var botoes=document.querySelectorAll('a.comprar');
+  botoes.forEach(function(a,i){
+    var u=new URL(a.href);
+    new URLSearchParams(location.search).forEach(function(v,k){u.searchParams.set(k,v)});
+    a.href=u.toString();
+    a.addEventListener('click',function(){if(window.fbq)fbq('trackCustom','CliqueComprar',{botao:i+1})});
+  });
+
+  // bolinhas da amostra de paginas
+  var trilho=document.getElementById('paginas'), folhas=trilho.children, bolas=document.querySelectorAll('#pontos button');
+  function alvoDe(i){var f=folhas[i], meio=matchMedia('(min-width:700px)').matches?0:(trilho.clientWidth-f.offsetWidth)/2;
+    return Math.max(0,Math.min(f.offsetLeft-meio,trilho.scrollWidth-trilho.clientWidth))}
+  function marcar(){var a=0,menor=1e9;for(var i=0;i<folhas.length;i++){var d=Math.abs(alvoDe(i)-trilho.scrollLeft);if(d<menor-1){menor=d;a=i}}
+    if(trilho.scrollLeft>=trilho.scrollWidth-trilho.clientWidth-2)a=folhas.length-1;
+    bolas.forEach(function(b,i){b.classList.toggle('on',i===a)})}
+  bolas.forEach(function(b,i){b.addEventListener('click',function(){trilho.scrollTo({left:alvoDe(i),behavior:'smooth'})})});
+  trilho.addEventListener('scroll',marcar,{passive:true}); marcar();
+
+  // botao fixo aparece depois do primeiro botao sair da tela
+  var f=document.getElementById('fixo'), primeiro=botoes[0];
+  function ver(){f.classList.toggle('on',primeiro.getBoundingClientRect().bottom<0)}
+  addEventListener('scroll',ver,{passive:true}); ver();
+})();
+</script>
+</body>
+</html>
